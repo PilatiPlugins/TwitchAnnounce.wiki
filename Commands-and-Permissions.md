@@ -2,6 +2,7 @@
 Shows command usage in-game (or console)
 
 Examples:
+
 ```
 twitchannounce
 twitchannounce help
@@ -11,8 +12,7 @@ twitchannounce help
 # Adding a Streamer
 Adds a new streamer to query in the twitch API
 
-Permission Node: 
-`twitchannounce.add`
+Permission Node: `twitchannounce.add`
 
 Examples:
 
@@ -27,8 +27,7 @@ if the priority is not informed the plugin will save it as 0, If you don't use p
 # List Streamers
 List all streamers in the config
 
-Permission Node:
-`twitchannounce.list`
+Permission Node: `twitchannounce.list`
 
 Example:
 
@@ -37,10 +36,10 @@ Example:
 # Remove Streamer
 Remove a Streamer from config
 
-Permission Node:
-`twitchannounce.remove`
+Permission Node: `twitchannounce.remove`
 
 Examples:
+
 ```
 twitchannounce remove {twitchUser}
 twitchannounce remove Dream
@@ -49,8 +48,7 @@ twitchannounce remove Dream
 # Manually Announcing
 This command will announce in chat without waiting for the timer, Ads will continue normally at the scheduled time
 
-Permission Node:
-`twitchannounce.announce`
+Permission Node: `twitchannounce.announce`
 
 Example:
 
