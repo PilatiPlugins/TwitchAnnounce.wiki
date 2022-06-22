@@ -31,7 +31,9 @@ Permission Node: `twitchannounce.list`
 
 Example:
 
-```twitchannounce list```
+```twitchannounce list
+
+```
 
 # Remove Streamer
 Remove a Streamer from config
