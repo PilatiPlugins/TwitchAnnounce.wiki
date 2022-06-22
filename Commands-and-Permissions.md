@@ -31,6 +31,7 @@ Permission Node:
 `twitchannounce.list`
 
 Example:
+
 ```twitchannounce list```
 
 # Remove Streamer
@@ -39,7 +40,7 @@ Remove a Streamer from config
 Permission Node:
 `twitchannounce.remove`
 
-Example:
+Examples:
 ```
 twitchannounce remove {twitchUser}
 twitchannounce remove Dream
@@ -52,4 +53,5 @@ Permission Node:
 `twitchannounce.announce`
 
 Example:
+
 ```twitchannounce announce```
