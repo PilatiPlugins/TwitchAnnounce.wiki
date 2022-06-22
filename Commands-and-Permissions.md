@@ -31,7 +31,8 @@ Permission Node: `twitchannounce.list`
 
 Example:
 
-```twitchannounce list
+```
+twitchannounce list
 
 ```
 
@@ -54,4 +55,6 @@ Permission Node: `twitchannounce.announce`
 
 Example:
 
-```twitchannounce announce```
+```
+twitchannounce announce
+```
