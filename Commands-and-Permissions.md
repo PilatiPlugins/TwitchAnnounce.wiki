@@ -2,11 +2,10 @@
 Shows command usage in-game (or console)
 
 Examples:
-`twitchannounce
-
-twitchannounce help
-
-[Any other twitchannounce invalid command]
+`
+    twitchannounce
+    twitchannounce help
+    [Any other twitchannounce invalid command]
 `
 
 # Adding a Streamer
