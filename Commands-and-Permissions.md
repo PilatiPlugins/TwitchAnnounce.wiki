@@ -33,7 +33,6 @@ Example:
 
 ```
 twitchannounce list
-
 ```
 
 # Remove Streamer
