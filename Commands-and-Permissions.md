@@ -1,5 +1,5 @@
 # Showing in-game Help
-Shows command usage in-game (or console)
+Shows command usage in-game (or console), Only shows the commands that the player has permission
 
 Examples:
 
