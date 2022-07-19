@@ -57,3 +57,8 @@ Example:
 ```
 twitchannounce announce
 ```
+
+# Receiving update announcements
+Players with that permission receive new releases update on login
+
+Permission Node: `twitchannounce.update`
